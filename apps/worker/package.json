@@ -1,0 +1,27 @@
+{
+  "name": "@reflect/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@reflect/db": "workspace:*",
+    "@reflect/events": "workspace:*",
+    "@reflect/memory": "workspace:*",
+    "@reflect/shared": "workspace:*",
+    "bullmq": "^5.53.2",
+    "drizzle-orm": "^0.44.2",
+    "ioredis": "^5.6.1",
+    "openai": "^4.104.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
